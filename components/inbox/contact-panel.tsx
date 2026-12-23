@@ -117,7 +117,7 @@ export function ContactPanel({
     <div className="flex h-full w-80 flex-col border-l border-border bg-background">
       {/* Header */}
       <div className="flex h-14 items-center justify-between border-b border-border px-4">
-        <h3 className="text-sm font-semibold">Contact Info</h3>
+        <h3 className="text-sm font-semibold">Dados do contato</h3>
         <button
           onClick={onClose}
           className="rounded-md p-1 text-muted-foreground hover:bg-accent hover:text-accent-foreground"
@@ -213,7 +213,7 @@ export function ContactPanel({
             <div>
               <h4 className="flex items-center gap-1.5 text-xs font-medium uppercase text-muted-foreground">
                 <Calendar className="h-3 w-3" />
-                Last Interaction
+                Última interação
               </h4>
               <p className="mt-1 text-sm">
                 {formatDate(details.contact.last_interaction_at)}
@@ -267,7 +267,7 @@ export function ContactPanel({
               <div>
                 <h4 className="flex items-center gap-1.5 text-xs font-medium uppercase text-muted-foreground">
                   <Hash className="h-3 w-3" />
-                  Custom Fields
+                  Campos personalizados
                 </h4>
                 <div className="mt-2 space-y-2">
                   {details.customFields.map((cf) => (
@@ -285,7 +285,7 @@ export function ContactPanel({
         </div>
       ) : (
         <div className="flex flex-1 items-center justify-center text-sm text-muted-foreground">
-          Contact not found
+          Contato não encontrado
         </div>
       )}
     </div>

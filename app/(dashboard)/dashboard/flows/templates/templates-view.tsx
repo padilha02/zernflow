@@ -322,12 +322,12 @@ export function TemplatesView({ workspaceId }: { workspaceId: string }) {
                 className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors"
               >
                 <ArrowLeft className="h-4 w-4" />
-                Flows
+                Fluxos
               </Link>
             </div>
-            <h1 className="text-2xl font-bold">Flow Templates</h1>
+            <h1 className="text-2xl font-bold">Modelos de fluxo</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Start with a pre-built flow and customize it to your needs
+              Comece com um modelo e personalize o fluxo
             </p>
           </div>
           <button
@@ -336,7 +336,7 @@ export function TemplatesView({ workspaceId }: { workspaceId: string }) {
             title="Coming soon"
           >
             <BookmarkPlus className="h-4 w-4" />
-            Save Current Flow as Template
+            Salvar fluxo atual como modelo
           </button>
         </div>
       </div>
@@ -399,7 +399,7 @@ export function TemplatesView({ workspaceId }: { workspaceId: string }) {
                   ) : (
                     <span className="inline-flex items-center gap-2">
                       <Sparkles className="h-3.5 w-3.5" />
-                      Use Template
+                      Usar modelo
                     </span>
                   )}
                 </button>

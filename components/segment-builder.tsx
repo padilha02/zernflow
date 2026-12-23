@@ -235,7 +235,7 @@ function FilterRuleRow({
             </select>
             <input
               type="text"
-              placeholder="Value..."
+              placeholder="Valor..."
               value={rule.value.split("::")[1] || ""}
               onChange={(e) => {
                 const fieldSlug = rule.value.split("::")[0] || "";
@@ -285,7 +285,7 @@ function FilterRuleRow({
         return (
           <input
             type="text"
-            placeholder="Value..."
+            placeholder="Valor..."
             value={rule.value}
             onChange={(e) => onChange({ ...rule, value: e.target.value })}
             className="rounded-lg border border-input bg-background px-3 py-1.5 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
@@ -436,7 +436,7 @@ function FilterGroupCard({
         className="mt-3 inline-flex items-center gap-1.5 text-xs font-medium text-primary hover:text-primary/80 transition-colors"
       >
         <Plus className="h-3 w-3" />
-        Add filter
+        Adicionar filtro
       </button>
     </div>
   );
@@ -551,7 +551,7 @@ export function SegmentBuilder({
         className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-border px-3 py-2 text-xs font-medium text-muted-foreground hover:border-primary hover:text-primary transition-colors"
       >
         <Plus className="h-3 w-3" />
-        Add filter group
+        Adicionar grupo de filtros
       </button>
 
       {/* JSON preview (collapsible) */}

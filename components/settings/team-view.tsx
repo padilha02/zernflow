@@ -148,7 +148,7 @@ export function TeamView({
             <ArrowLeft className="h-4 w-4" />
           </Link>
           <div>
-            <h1 className="text-2xl font-bold">Team</h1>
+            <h1 className="text-2xl font-bold">Equipe</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Manage members and invitations for {workspaceName}
             </p>
@@ -244,10 +244,10 @@ export function TeamView({
               <section>
                 <div className="flex items-center gap-2">
                   <Mail className="h-4 w-4 text-muted-foreground" />
-                  <h2 className="text-sm font-semibold">Invite a Member</h2>
+                  <h2 className="text-sm font-semibold">Convidar membro</h2>
                 </div>
                 <p className="mt-1 text-xs text-muted-foreground">
-                  Send an invitation link. The invite expires in 7 days.
+                  Envie um link de convite. Ele expira em sete dias.
                 </p>
 
                 <form onSubmit={handleInvite} className="mt-4 flex gap-2">
@@ -258,7 +258,7 @@ export function TeamView({
                       setInviteEmail(e.target.value);
                       setInviteError(null);
                     }}
-                    placeholder="colleague@example.com"
+                    placeholder="colega@exemplo.com"
                     required
                     className="flex-1 rounded-lg border border-input bg-background px-3 py-2 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
                   />
@@ -289,7 +289,7 @@ export function TeamView({
                 )}
                 {inviteSuccess && (
                   <p className="mt-2 text-xs text-green-600">
-                    Invite sent successfully!
+                    Convite enviado com sucesso!
                   </p>
                 )}
               </section>

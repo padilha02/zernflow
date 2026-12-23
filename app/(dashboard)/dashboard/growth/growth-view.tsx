@@ -290,7 +290,7 @@ export function GrowthView({
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-2xl font-bold text-foreground">
-              Growth Tools
+              Ferramentas de crescimento
             </h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Comment-to-DM automation for lead capture and engagement
@@ -302,7 +302,7 @@ export function GrowthView({
             className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 disabled:opacity-50"
           >
             <Plus className="h-4 w-4" />
-            New Comment Rule
+            Nova regra de comentários
           </button>
         </div>
       </div>
@@ -376,7 +376,7 @@ export function GrowthView({
               {/* Flow */}
               <div>
                 <label className="text-xs font-medium text-muted-foreground">
-                  Response Flow
+                  Fluxo de resposta
                 </label>
                 <select
                   value={form.flowId}
@@ -412,7 +412,7 @@ export function GrowthView({
               {/* Match Type */}
               <div>
                 <label className="text-xs font-medium text-muted-foreground">
-                  Match Type
+                  Tipo de correspondência
                 </label>
                 <select
                   value={form.matchType}
@@ -436,7 +436,7 @@ export function GrowthView({
               {/* Public reply text (optional) */}
               <div className="sm:col-span-2">
                 <label className="text-xs font-medium text-muted-foreground">
-                  Public Reply (optional)
+                  Resposta pública (opcional)
                 </label>
                 <input
                   type="text"
@@ -479,7 +479,7 @@ export function GrowthView({
                 onClick={handleCancelForm}
                 className="rounded-lg border border-border px-4 py-2 text-sm font-medium text-foreground hover:bg-muted"
               >
-                Cancel
+                Cancelar
               </button>
               {editingId ? (
                 <button
@@ -511,7 +511,7 @@ export function GrowthView({
           <div className="mt-8 rounded-xl border border-dashed border-input p-8 text-center">
             <MessageCircle className="mx-auto h-10 w-10 text-muted-foreground/50" />
             <h2 className="mt-3 text-lg font-semibold text-foreground">
-              Connect a channel first
+              Conecte um canal primeiro
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
               You need at least one active channel to set up comment automation.
@@ -529,7 +529,7 @@ export function GrowthView({
           <div className="mt-8 rounded-xl border border-dashed border-input p-8 text-center">
             <MessageCircle className="mx-auto h-10 w-10 text-muted-foreground/50" />
             <h2 className="mt-3 text-lg font-semibold text-foreground">
-              Create a flow first
+              Crie um fluxo primeiro
             </h2>
             <p className="mt-2 text-sm text-muted-foreground">
               Publish at least one flow to use as the DM response when comments
@@ -548,7 +548,7 @@ export function GrowthView({
         {triggers.length > 0 && (
           <div className="mt-8">
             <h2 className="text-lg font-semibold text-foreground">
-              Active Comment Rules
+              Regras de comentários ativas
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
               When a comment matches a keyword, the linked flow sends a DM to
@@ -590,7 +590,7 @@ export function GrowthView({
                                   : "bg-muted-foreground"
                               )}
                             />
-                            {trigger.is_active ? "Active" : "Paused"}
+                            {trigger.is_active ? "Ativo" : "Pausado"}
                           </span>
 
                           {channel && (
@@ -603,7 +603,7 @@ export function GrowthView({
 
                           {!trigger.channel_id && (
                             <span className="text-xs text-muted-foreground">
-                              All channels
+                              Todos os canais
                             </span>
                           )}
                         </div>
@@ -695,10 +695,10 @@ export function GrowthView({
         {recentLogs.length > 0 && (
           <div className="mt-8">
             <h2 className="text-lg font-semibold text-foreground">
-              Recent Activity
+              Atividade recente
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Latest processed comments and their outcomes.
+              Últimos comentários processados e seus resultados.
             </p>
 
             <div className="mt-4 overflow-hidden rounded-xl border border-border">

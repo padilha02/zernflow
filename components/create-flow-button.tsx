@@ -49,7 +49,7 @@ export function CreateFlowButton() {
       ) : (
         <Plus className="h-4 w-4" />
       )}
-      {creating ? "Creating..." : "New Flow"}
+      {creating ? "Creating..." : "Novo fluxo"}
     </button>
   );
 }

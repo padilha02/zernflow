@@ -32,7 +32,7 @@ const statusConfig: Record<
   { label: string; icon: React.ElementType; className: string }
 > = {
   draft: {
-    label: "Draft",
+    label: "Rascunho",
     icon: FileEdit,
     className: "bg-muted text-muted-foreground",
   },
@@ -145,9 +145,9 @@ export function BroadcastsView({
       <div className="border-b border-border px-8 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-bold">Broadcasts</h1>
+            <h1 className="text-2xl font-bold">Disparos</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Send messages to multiple contacts at once
+              Envie mensagens a vários contatos de uma vez
             </p>
           </div>
           <button
@@ -155,7 +155,7 @@ export function BroadcastsView({
             className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
           >
             <Plus className="h-4 w-4" />
-            Create Broadcast
+            Criar disparo
           </button>
         </div>
 
@@ -165,7 +165,7 @@ export function BroadcastsView({
             <div className="flex items-center gap-3">
               <input
                 type="text"
-                placeholder="Broadcast name..."
+                placeholder="Nome do disparo..."
                 value={newName}
                 onChange={(e) => setNewName(e.target.value)}
                 onKeyDown={(e) => {
@@ -191,7 +191,7 @@ export function BroadcastsView({
                 }}
                 className="rounded-lg px-3 py-2 text-sm text-muted-foreground hover:bg-accent"
               >
-                Cancel
+                Cancelar
               </button>
             </div>
 
@@ -208,7 +208,7 @@ export function BroadcastsView({
                 )}
               >
                 <Filter className="h-3.5 w-3.5" />
-                Target specific contacts
+                Selecionar contatos específicos
                 <ChevronDown
                   className={cn(
                     "h-3 w-3 transition-transform",
@@ -240,7 +240,7 @@ export function BroadcastsView({
               No broadcasts yet
             </p>
             <p className="mt-1 text-xs text-muted-foreground/70">
-              Create your first broadcast to send messages to your contacts
+              Crie seu primeiro disparo para enviar mensagens aos seus contatos
             </p>
           </div>
         ) : (
@@ -486,13 +486,13 @@ function BroadcastDetail({
               value={messageText}
               onChange={(e) => setMessageText(e.target.value)}
               disabled={!isDraft}
-              placeholder="Type your broadcast message here..."
+              placeholder="Digite a mensagem do disparo..."
               rows={6}
               className="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring disabled:cursor-not-allowed disabled:opacity-60"
             />
             {isDraft && (
               <p className="text-xs text-muted-foreground">
-                This message will be sent to all contacts matching your segment
+                A mensagem será enviada aos contatos que correspondem ao segmento
                 filter{broadcast.segment_filter ? "" : " (all subscribed contacts)"}.
               </p>
             )}
@@ -503,7 +503,7 @@ function BroadcastDetail({
             <div className="rounded-lg border border-border bg-card p-4">
               <div className="flex items-center gap-2 text-sm font-medium">
                 <Filter className="h-4 w-4 text-muted-foreground" />
-                Segment filter applied
+                Filtro de segmento aplicado
               </div>
               <pre className="mt-2 overflow-auto rounded bg-muted p-3 text-xs text-muted-foreground">
                 {JSON.stringify(broadcast.segment_filter, null, 2)}

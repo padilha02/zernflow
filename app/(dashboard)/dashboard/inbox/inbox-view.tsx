@@ -118,7 +118,7 @@ export function InboxView({
               aria-label="Show contact info"
             >
               <User className="h-3.5 w-3.5" />
-              Contact info
+              Dados do contato
             </button>
           </div>
         )}

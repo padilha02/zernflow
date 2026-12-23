@@ -81,7 +81,7 @@ export function ContactsView({
       <div className="border-b border-border px-8 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-bold">Contacts</h1>
+            <h1 className="text-2xl font-bold">Contatos</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               {contacts.length} contact{contacts.length !== 1 ? "s" : ""} in your workspace
             </p>
@@ -94,7 +94,7 @@ export function ContactsView({
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
             <input
               type="text"
-              placeholder="Search by name or email..."
+              placeholder="Buscar por nome ou e-mail..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               className="w-full rounded-lg border border-input bg-background py-2 pl-9 pr-3 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
@@ -182,7 +182,7 @@ export function ContactsView({
               No contacts found
             </p>
             <p className="mt-1 text-xs text-muted-foreground/70">
-              Contacts are created automatically when someone messages your channels
+              Os contatos são criados automaticamente quando alguém envia uma mensagem aos seus canais
             </p>
           </div>
         ) : (
@@ -190,13 +190,13 @@ export function ContactsView({
             <thead>
               <tr className="border-b border-border bg-muted/50 text-left">
                 <th className="px-8 py-3 text-xs font-medium uppercase text-muted-foreground">
-                  Name
+                  Nome
                 </th>
                 <th className="px-4 py-3 text-xs font-medium uppercase text-muted-foreground">
                   Email
                 </th>
                 <th className="px-4 py-3 text-xs font-medium uppercase text-muted-foreground">
-                  Last Interaction
+                  Última interação
                 </th>
                 <th className="px-4 py-3 text-xs font-medium uppercase text-muted-foreground">
                   Tags

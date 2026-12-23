@@ -6,15 +6,15 @@ import type { SequenceStatus, Json } from "@/lib/types/database";
 
 const statusConfig: Record<SequenceStatus, { label: string; classes: string }> = {
   draft: {
-    label: "Draft",
+    label: "Rascunho",
     classes: "bg-muted text-muted-foreground",
   },
   active: {
-    label: "Active",
+    label: "Ativo",
     classes: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-400",
   },
   paused: {
-    label: "Paused",
+    label: "Pausado",
     classes: "bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400",
   },
 };
@@ -62,9 +62,9 @@ export default async function SequencesPage() {
       <div className="border-b border-border px-8 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-bold">Sequences</h1>
+            <h1 className="text-2xl font-bold">Sequências</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Create drip campaigns to nurture contacts over time
+              Crie campanhas automáticas para nutrir seus contatos
             </p>
           </div>
           <CreateSequenceButton />
@@ -75,9 +75,9 @@ export default async function SequencesPage() {
       {!sequences || sequences.length === 0 ? (
         <div className="mt-12 rounded-xl border border-dashed border-border p-12 text-center">
           <ListOrdered className="mx-auto h-10 w-10 text-muted-foreground" />
-          <h2 className="mt-4 text-lg font-semibold">No sequences yet</h2>
+          <h2 className="mt-4 text-lg font-semibold">Nenhuma sequência criada</h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Create your first sequence to start nurturing contacts automatically.
+            Crie sua primeira sequência para nutrir contatos automaticamente.
           </p>
           <div className="mt-4">
             <CreateSequenceButton />

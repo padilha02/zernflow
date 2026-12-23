@@ -21,9 +21,9 @@ export default async function InvitePage({
     return (
       <div className="flex min-h-screen items-center justify-center px-4">
         <div className="w-full max-w-sm text-center space-y-4">
-          <h1 className="text-2xl font-bold">Invite not found</h1>
+          <h1 className="text-2xl font-bold">Convite não encontrado</h1>
           <p className="text-sm text-muted-foreground">
-            This invite link may be invalid or has been revoked.
+            O link pode ser inválido ou ter sido revogado.
           </p>
           <a
             href="/login"
@@ -43,10 +43,10 @@ export default async function InvitePage({
     return (
       <div className="flex min-h-screen items-center justify-center px-4">
         <div className="w-full max-w-sm text-center space-y-4">
-          <h1 className="text-2xl font-bold">Invite expired</h1>
+          <h1 className="text-2xl font-bold">Convite expirado</h1>
           <p className="text-sm text-muted-foreground">
-            This invite has expired. Please ask the workspace owner to send a
-            new one.
+            Este convite expirou. Peça à pessoa responsável pelo espaço de trabalho para enviar um
+            novo convite.
           </p>
           <a
             href="/login"
@@ -63,9 +63,9 @@ export default async function InvitePage({
     return (
       <div className="flex min-h-screen items-center justify-center px-4">
         <div className="w-full max-w-sm text-center space-y-4">
-          <h1 className="text-2xl font-bold">Invite already used</h1>
+          <h1 className="text-2xl font-bold">Convite já usado</h1>
           <p className="text-sm text-muted-foreground">
-            This invite has already been accepted.
+            Este convite já foi aceito.
           </p>
           <a
             href="/dashboard"

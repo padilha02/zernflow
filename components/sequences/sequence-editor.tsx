@@ -29,16 +29,16 @@ interface SequenceEditorProps {
 
 const statusConfig = {
   draft: {
-    label: "Draft",
+    label: "Rascunho",
     classes: "bg-muted text-muted-foreground",
   },
   active: {
-    label: "Active",
+    label: "Ativo",
     classes:
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-400",
   },
   paused: {
-    label: "Paused",
+    label: "Pausado",
     classes:
       "bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400",
   },
@@ -152,7 +152,7 @@ export function SequenceEditor({ sequence }: SequenceEditorProps) {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 className="text-2xl font-bold bg-transparent border-none outline-none focus:ring-0 p-0"
-                placeholder="Sequence name"
+                placeholder="Nome da sequência"
               />
               <span
                 className={cn(
@@ -182,7 +182,7 @@ export function SequenceEditor({ sequence }: SequenceEditorProps) {
               className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 disabled:opacity-50"
             >
               {saving && <Loader2 className="h-4 w-4 animate-spin" />}
-              {saving ? "Saving..." : "Save"}
+              {saving ? "Saving..." : "Salvar"}
             </button>
             <button
               onClick={() => setConfirmDelete(true)}
@@ -196,7 +196,7 @@ export function SequenceEditor({ sequence }: SequenceEditorProps) {
               open={confirmDelete}
               title="Delete sequence"
               message="Are you sure you want to delete this sequence? This action cannot be undone."
-              confirmLabel="Delete"
+              confirmLabel="Excluir"
               destructive
               onConfirm={() => {
                 setConfirmDelete(false);
@@ -219,7 +219,7 @@ export function SequenceEditor({ sequence }: SequenceEditorProps) {
             <textarea
               value={description}
               onChange={(e) => setDescription(e.target.value)}
-              placeholder="What is this sequence for?"
+              placeholder="Para que serve esta sequência?"
               rows={2}
               className="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
             />
@@ -320,7 +320,7 @@ function StepCard({
           <textarea
             value={step.content || ""}
             onChange={(e) => onChange({ content: e.target.value })}
-            placeholder="Type your message..."
+            placeholder="Digite sua mensagem..."
             rows={3}
             className="w-full rounded-lg border border-input bg-background px-3 py-2 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring"
           />
@@ -435,7 +435,7 @@ function AddStepButton({
             onClick={() => setOpen(false)}
             className="rounded-lg px-2 py-1.5 text-xs text-muted-foreground hover:bg-accent"
           >
-            Cancel
+            Cancelar
           </button>
         </div>
       ) : (

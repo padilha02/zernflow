@@ -209,9 +209,9 @@ export function ChannelsView({
       <div className="border-b border-border px-8 py-6">
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-bold">Channels</h1>
+            <h1 className="text-2xl font-bold">Canais</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Your connected social media accounts from Zernio
+              Contas de redes sociais conectadas pela Zernio
             </p>
           </div>
           <div className="flex items-center gap-3">
@@ -236,7 +236,7 @@ export function ChannelsView({
                 className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity"
               >
                 <Plus className="h-4 w-4" />
-                Connect Channel
+                Conectar canal
               </button>
               {showPlatformPicker && (
                 <div className="absolute right-0 top-full z-50 mt-2 w-56 rounded-xl border border-border bg-card p-2 shadow-lg">
@@ -271,15 +271,15 @@ export function ChannelsView({
               No channels yet
             </p>
             <p className="mt-1 max-w-xs text-center text-xs text-muted-foreground/70">
-              Connect a social media account to start building flows and
-              automating conversations.
+              Conecte uma rede social para criar fluxos e
+              automatizar conversas.
             </p>
             <button
               onClick={() => setShowPlatformPicker(true)}
               className="mt-4 inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90 transition-opacity"
             >
               <Plus className="h-4 w-4" />
-              Connect Channel
+              Conectar canal
             </button>
           </div>
         ) : (
@@ -392,7 +392,7 @@ export function ChannelsView({
                             : "bg-muted-foreground"
                         )}
                       />
-                      {channel.is_active ? "Active" : "Inactive"}
+                      {channel.is_active ? "Ativo" : "Inactive"}
                     </span>
                     <span className="text-[10px] text-muted-foreground">
                       Connected{" "}
@@ -429,7 +429,7 @@ export function ChannelsView({
                               ? "border-green-200 bg-green-50 text-green-600"
                               : "border-border bg-card text-muted-foreground/60 hover:bg-muted hover:text-muted-foreground"
                           )}
-                          title={copiedId === channel.id ? "Copied!" : "Copy DM link"}
+                          title={copiedId === channel.id ? "Copiado!" : "Copy DM link"}
                         >
                           {copiedId === channel.id ? (
                             <Check className="h-3 w-3" />
@@ -455,7 +455,7 @@ export function ChannelsView({
           channelToDelete?.username ??
           (channelToDelete ? platformLabel(channelToDelete.platform) : "this channel")
         } from Zernio and permanently deletes its conversations, contact links, and stats in Zernflow. This cannot be undone.`}
-        confirmLabel="Delete"
+        confirmLabel="Excluir"
         destructive
         onConfirm={handleDelete}
         onCancel={() => setChannelToDelete(null)}

@@ -39,15 +39,15 @@ function subscribeToThemeClass(callback: () => void) {
 }
 
 const navigation = [
-  { name: "Flows", href: "/dashboard/flows", icon: GitBranch },
-  { name: "Inbox", href: "/dashboard/inbox", icon: MessageSquare },
-  { name: "Contacts", href: "/dashboard/contacts", icon: Users },
-  { name: "Broadcasts", href: "/dashboard/broadcasts", icon: Radio },
-  { name: "Sequences", href: "/dashboard/sequences", icon: ListOrdered },
-  { name: "Analytics", href: "/dashboard/analytics", icon: BarChart3 },
-  { name: "Growth", href: "/dashboard/growth", icon: Sprout },
-  { name: "Channels", href: "/dashboard/channels", icon: Plug },
-  { name: "Settings", href: "/dashboard/settings", icon: Settings },
+  { name: "Fluxos", href: "/dashboard/flows", icon: GitBranch },
+  { name: "Caixa de entrada", href: "/dashboard/inbox", icon: MessageSquare },
+  { name: "Contatos", href: "/dashboard/contacts", icon: Users },
+  { name: "Disparos", href: "/dashboard/broadcasts", icon: Radio },
+  { name: "Sequências", href: "/dashboard/sequences", icon: ListOrdered },
+  { name: "Relatórios", href: "/dashboard/analytics", icon: BarChart3 },
+  { name: "Crescimento", href: "/dashboard/growth", icon: Sprout },
+  { name: "Canais", href: "/dashboard/channels", icon: Plug },
+  { name: "Configurações", href: "/dashboard/settings", icon: Settings },
 ];
 
 export function Sidebar({
@@ -112,14 +112,14 @@ export function Sidebar({
           className="flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground transition-colors"
         >
           {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          {dark ? "Light mode" : "Dark mode"}
+          {dark ? "Modo claro" : "Modo escuro"}
         </button>
         <button
           onClick={handleSignOut}
           className="flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground transition-colors"
         >
           <LogOut className="h-4 w-4" />
-          Sign out
+          Sair
         </button>
       </div>
     </div>

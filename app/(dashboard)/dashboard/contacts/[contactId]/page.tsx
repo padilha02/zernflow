@@ -73,7 +73,7 @@ export default async function ContactDetailPage({
           className="mb-4 inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          Back to contacts
+          Voltar para contatos
         </Link>
         <div className="flex items-center gap-4">
           <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-muted text-lg font-semibold">
@@ -148,7 +148,7 @@ export default async function ContactDetailPage({
           {/* Connected channels */}
           <div>
             <h2 className="mb-3 text-sm font-semibold uppercase text-muted-foreground">
-              Connected Channels
+              Canais conectados
             </h2>
             {channels.length === 0 ? (
               <p className="text-sm text-muted-foreground/60">No channels</p>
@@ -233,7 +233,7 @@ export default async function ContactDetailPage({
           {customFields.length > 0 && (
             <div>
               <h2 className="mb-3 text-sm font-semibold uppercase text-muted-foreground">
-                Custom Fields
+                Campos personalizados
               </h2>
               <div className="space-y-2">
                 {customFields.map((cf, i) => (

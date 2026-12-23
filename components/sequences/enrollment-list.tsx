@@ -15,7 +15,7 @@ interface Enrollment {
 
 const statusConfig = {
   active: {
-    label: "Active",
+    label: "Ativo",
     classes:
       "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-400",
   },
@@ -65,9 +65,9 @@ export function EnrollmentList({
   return (
     <div className="px-8 py-6">
       <div className="mx-auto max-w-2xl">
-        <h2 className="text-lg font-semibold">Enrollments</h2>
+        <h2 className="text-lg font-semibold">Inscrições</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Contacts currently in this sequence
+          Contatos que estão nesta sequência
         </p>
 
         {enrollments.length === 0 ? (
@@ -77,7 +77,7 @@ export function EnrollmentList({
               No contacts enrolled yet
             </p>
             <p className="mt-1 text-xs text-muted-foreground/70">
-              Contacts can be enrolled via flows or manually
+              Inscreva contatos manualmente ou por meio de fluxos
             </p>
           </div>
         ) : (

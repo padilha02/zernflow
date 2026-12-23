@@ -125,7 +125,7 @@ export function DeleteFlowButton({
         open={confirmOpen}
         title="Delete flow"
         message={`"${flow.name}" and its triggers, versions, and run history will be permanently deleted. This cannot be undone.`}
-        confirmLabel="Delete"
+        confirmLabel="Excluir"
         destructive
         onConfirm={() => {
           setConfirmOpen(false);
@@ -268,7 +268,7 @@ export function ImportFlowButton() {
                 onClick={() => setPreview(null)}
                 className="flex-1 rounded-lg border border-border px-4 py-2 text-sm font-medium text-foreground hover:bg-muted transition-colors"
               >
-                Cancel
+                Cancelar
               </button>
               <button
                 onClick={handleConfirmImport}
